@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>MTG Scry</title>
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+   <style>
+        @media (min-width: 768px) {
+            .header-responsive {
+                position: static !important;
+            }
+        }
+    </style>
+</head>
+<body class="m-0 p-0" style="font-family: 'Montserrat', sans-serif; background-color: #e8e8d6;">
+    <header class="sticky-top header-responsive" style="z-index: 1030;">
+        <div class="py-md-2 px-md-3 d-flex align-items-center justify-content-between" style="background-color: #2d1f42;">
+            <button type="button" class="d-md-none btn p-0 border-0 shadow-none" aria-label="Menú" data-bs-toggle="collapse" data-bs-target="#menuMobil">
+                <img src="../media/img/menu.jpg" alt="Menú" class="d-md-none" style="width: 70px;">
+            </button>
+            <div class="d-flex align-items-center gap-2">
+                <img src="../media/img/logo_mtg_scry.webp" alt="MTG Scry" class="d-md-none" width="60">
+                <img src="../media/img/logo_mtg_scry.webp" alt="MTG Scry" class="d-none d-md-inline-block" width="100">
+                <h1 class="m-0 fs-4 d-md-none" style="color: #e8e8d6;">MTG Scry</h1>
+                <h1 class="m-0 d-none d-md-block" style="color: #e8e8d6; font-size: 45px;">MTG Scry</h1>
+            </div>
+            <button type="button" class="d-md-none btn p-0 border-0 shadow-none" aria-label="Cercar">
+                <img src="../media/img/lupa.jpg" alt="Cercar" class="d-md-none" style="width: 55px;">
+            </button>
+        </div>
+        <div class="collapse d-md-none position-absolute start-0 w-100" id="menuMobil" style="background-color: #2d1f42; top: 100%;">
+            <div class="d-flex flex-column gap-2">
+                <a href="../Activitat_6/index_bootstrap.html" class="text-decoration-none fw-bold py-2 px-3" style="color: #e8e8d6;"><i class="fa-solid fa-house me-1"></i>Home</a>
+                <a href="../Activitat_6/productes_bootstrap.html" class="text-decoration-none fw-bold py-2 px-3" style="color: #e8e8d6;"><i class="fa-brands fa-wizards-of-the-coast me-1"></i>Productes</a>
+                <a href="../Activitat_6/ofertes_bootstrap.html" class="text-decoration-none fw-bold py-2 px-3" style="color: #e8e8d6;"><i class="fa-solid fa-percent me-1"></i>Ofertes</a>
+                <div class="dropdown">
+                    <a href="#" class="text-decoration-none fw-bold py-2 px-3 dropdown-toggle" style="color: #e8e8d6;" id="dropdownMenuLink" data-bs-toggle="dropdown" aria-expanded="false"><i class="fa-solid fa-file-lines me-1"></i>EAC2</a>
+                    <ul class="dropdown-menu" aria-labelledby="dropdownMenuLink" style="background-color: #6243a3;">
+                        <li><a class="dropdown-item" href="../EAC2/imatges.html" style="color: #e8e8d6;">Imatges</a></li>
+                        <li><a class="dropdown-item" href="../EAC2/audio.html" style="color: #e8e8d6;">Audio</a></li>
+                        <li><a class="dropdown-item" href="../EAC2/video.html" style="color: #e8e8d6;">Vídeo</a></li>
+                        <li><a class="dropdown-item" href="../EAC2/transicions.html" style="color: #e8e8d6;">Transicions</a></li>
+                        <li><a class="dropdown-item" href="../EAC2/grafica.html" style="color: #e8e8d6;">Gràfica</a></li>
+                        <li><a class="dropdown-item" href="../EAC2/galeria.html" style="color: #e8e8d6;">Galeria</a></li>
+                        <li><a class="dropdown-item" href="../EAC2/contacte.html" style="color: #e8e8d6;">Contacte</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <div class="sticky-top d-none d-md-block">
+        <nav class="d-flex align-items-center" style="margin-top: 20px; height: 50px; background-color: #2d1f42;">
+            <a href="../Activitat_6/index_bootstrap.html" class="fs-4 text-decoration-none fw-bold py-2 px-3" style="color: #e8e8d6;"><i class="fa-solid fa-house me-1"></i>Home</a>
+            <a href="../Activitat_6/productes_bootstrap.html" class="fs-4 text-decoration-none fw-bold py-2 px-3" style="color: #e8e8d6;"><i class="fa-brands fa-wizards-of-the-coast me-1"></i>Productes</a>
+            <a href="../Activitat_6/ofertes_bootstrap.html" class="fs-4 text-decoration-none fw-bold py-2 px-3" style="color: #e8e8d6;"><i class="fa-solid fa-percent me-1"></i>Ofertes</a>
+            <div class="dropdown">
+                <a href="#" class="fs-4 text-decoration-none fw-bold py-2 px-3 dropdown-toggle" style="color: #e8e8d6;" id="dropdownMenuLink" data-bs-toggle="dropdown" aria-expanded="false"><i class="fa-solid fa-file-lines me-1"></i>EAC2</a>
+                <ul class="dropdown-menu" aria-labelledby="dropdownMenuLink" style="background-color: #6243a3;">
+                    <li><a class="dropdown-item" href="../EAC2/imatges.html" style="color: #e8e8d6;">Imatges</a></li>
+                    <li><a class="dropdown-item" href="../EAC2/audio.html" style="color: #e8e8d6;">Audio</a></li>
+                    <li><a class="dropdown-item" href="../EAC2/video.html" style="color: #e8e8d6;">Vídeo</a></li>
+                    <li><a class="dropdown-item" href="../EAC2/transicions.html" style="color: #e8e8d6;">Transicions</a></li>
+                    <li><a class="dropdown-item" href="../EAC2/grafica.html" style="color: #e8e8d6;">Gràfica</a></li>
+                    <li><a class="dropdown-item" href="../EAC2/galeria.html" style="color: #e8e8d6;">Galeria</a></li>
+                    <li><a class="dropdown-item" href="../EAC2/contacte.html" style="color: #e8e8d6;">Contacte</a></li>
+                </ul>
+            </div>
+            
+            <div class="d-flex align-items-stretch rounded-pill overflow-hidden ms-auto me-3" style="max-width: 380px; height: 42px; background-color: #2d1f42; border: 2px solid #2d1f42;">
+                <input type="search" class="flex-grow-1 h-100 border-0 shadow-none m-0 px-3 py-0 bg-white" placeholder="Buscar cartes, sobres..." style="border-radius: 9999px 0 0 9999px; font-size: 14px; outline: none;">
+                <button type="submit" class="d-block h-100 p-0 m-0 border-0 overflow-hidden shadow-none" aria-label="Cercar" style="width: 48px; background-color: #2d1f42; cursor: pointer;">
+                    <img src="../media/img/lupa2.jpg" alt="Cercar" class="w-100 h-100 d-block object-fit-cover" style="transition: filter 0.2s ease, transform 0.2s ease;">
+                </button>
+            </div>
+        </nav>
+    </div>
+    <main>
+        
+        <section class="mb-5">
+            <h2 class="fw-bold mb-3" style="color: #2d1f42;">Integració d'àudio a la Web</h2>
+            <audio id="reproductor">
+                <source src="../media/audio/MP4vsAVImix.ogg" type="audio/ogg">
+                Ho sento, el teu navegador no suporta àudio d'HTML5.
+            
+            </audio>
+            <div>
+                <button name="Play_audio" onclick="audio.play()"><i class="fa-solid fa-play"></i></button>
+                <button name="Pause_audio" onclick="audio.pause()"><i class="fa-solid fa-pause"></i></button>
+                <button name="Volume_Up" onclick="audio.volume+=0.2"><i class="fa-solid fa-volume-high"></i></button>
+                <button name="Volume_DOWN" onclick="audio.volume-=0.2"><i class="fa-solid fa-volume-low"></i></button>
+                <button name="Volume_OFF" onclick="audio.volume=0"><i class="fa-solid fa-volume-xmark"></i></button>
+                <button name="GotoBegin" onclick="audio.currentTime=0"><i class="fa-solid fa-backward-fast"></i></button>
+                <button name="Forward" onclick="audio.currentTime=audio.currentTime+2"><i
+                        class="fa-solid fa-forward"></i></button>
+            </div>
+            <script>
+                let audio = document.getElementById('reproductor');                
+            </script>
+        </section>
+        
+    </main>
+    <footer>
+        <div style="background-color: #2d1f42; color: #e8e8d6;">
+            <div class="d-flex align-items-center gap-2">
+                <div class="logo-footer">
+                    <img src="../media/img/logo_mtg_scry.webp" alt="Logo MTG Scry" style="width: 60px;">
+                </div>
+                <div class="row flex-grow-1 m-0">
+                    <a href="sobre_nosaltres.html" class="col-6 small p-1 text-nowrap text-decoration-none" style="font-size: 12px; color: inherit;">Sobre nosaltres</a>
+                    <a href="treballa_nosaltres.html" class="col-6 small p-1 text-nowrap text-decoration-none" style="font-size: 12px; color: inherit;">Treballa amb nosaltres</a>
+                    <a href="contacte.html" class="col-6 small p-1 text-nowrap text-decoration-none" style="font-size: 12px; color: inherit;">Contacte</a>
+                    <a href="politica_privadesa.html" class="col-6 small p-1 text-nowrap text-decoration-none" style="font-size: 12px; color: inherit;">Política de privadesa</a>
+                </div>
+            </div>
+            <div class="d-flex">
+                <div class="px-2">
+                    <p class="small mb-0">&copy; 2026 MTG Scry</p>
+                </div>
+                <div class="d-flex justify-content-end gap-2 ms-auto me-2">
+                    <a href="https://www.instagram.com/" target="_blank" class="p-0">
+                        <img src="../media/img/insta.jpg" alt="Instagram" width="20" height="20">
+                    </a>
+                    <a href="https://twitter.com/" target="_blank" class="p-0">
+                        <img src="../media/img/x.jpg" alt="X" width="20" height="20">
+                    </a>
+                    <a href="https://www.youtube.com/" target="_blank" class="p-0">
+                        <img src="../media/img/yt.jpg" alt="YouTube" width="20" height="20">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
