@@ -1,0 +1,31 @@
+<form [formGroup]="contactForm" (ngSubmit)="onSubmit()">
+  <mat-form-field appearance="outline">
+    <mat-label>Nom</mat-label>
+    <input matInput type="text" formControlName="nom">
+    @if (contactForm.controls.nom.hasError('required')) {
+      <mat-error>El nom és obligatori</mat-error>
+    }
+  </mat-form-field>
+
+  <mat-form-field appearance="outline">
+    <mat-label>Email</mat-label>
+    <input matInput type="email" formControlName="email">
+    @if (contactForm.controls.email.hasError('required')) {
+      <mat-error>El correu electrònic és obligatori</mat-error>
+    }
+    @if (contactForm.controls.email.hasError('email')) {
+      <mat-error>El correu electrònic ha de ser vàlid</mat-error>
+    }
+  </mat-form-field>
+
+  <mat-form-field appearance="outline">
+    <mat-label>Telèfon</mat-label>
+    <input matInput type="tel" formControlName="telefon">
+  </mat-form-field>
+
+  <mat-form-field appearance="outline">
+    <mat-label>Missatge</mat-label>
+    <textarea matInput formControlName="missatge"></textarea>
+  </mat-form-field>
+  <button mat-raised-button color="primary" type="submit">Enviar</button>
+</form>
